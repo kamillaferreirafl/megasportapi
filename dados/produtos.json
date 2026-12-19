@@ -1,0 +1,140 @@
+[{
+  "_id": {
+    "$oid": "6b1f0d25835a8246713e312a"
+  },
+  "nome": "Bola de Futebol Nike",
+  "descricao": "Bola de futebol para campo",
+  "preco": 199.9,
+  "categoria": "BOLAS",
+  "marca": "Nike",
+  "imagem": "https://exemplo.com/bola-nike.jpg",
+  "estoque": 15,
+  "ativo": true,
+  "createdAt": {
+    "$date": "2026-12-13T21:24:53.924Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-13T21:24:53.924Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b25e968d11c8f0eede72a6c"
+  },
+  "nome": "Chuteira Adidas Predator",
+  "descricao": "Chuteira para futebol de campo",
+  "preco": 649.9,
+  "categoria": "CALÇADOS",
+  "marca": "Adidas",
+  "imagem": "https://exemplo.com/chuteira-predator.jpg",
+  "estoque": 12,
+  "ativo": true,
+  "createdAt": {
+    "$date": "2026-12-19T02:18:16.024Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-19T02:18:16.024Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b25e97bd11c8f0eede72a6d"
+  },
+  "nome": "Camisa Nike Dri-FIT",
+  "descricao": "Camisa esportiva com tecnologia de respirabilidade",
+  "preco": 149.9,
+  "categoria": "VESTUÁRIO",
+  "marca": "Nike",
+  "imagem": "https://exemplo.com/camisa-nike.jpg",
+  "estoque": 25,
+  "ativo": true,
+  "createdAt": {
+    "$date": "2026-12-19T02:18:35.576Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-19T02:18:35.576Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b25e98ad11c8f0eede72a6e"
+  },
+  "nome": "Bola Adidas Champions League",
+  "descricao": "Bola de futebol para campo",
+  "preco": 299.9,
+  "categoria": "BOLAS",
+  "marca": "Adidas",
+  "imagem": "https://exemplo.com/bola-adidas.jpg",
+  "estoque": 18,
+  "ativo": true,
+  "createdAt": {
+    "$date": "2026-12-19T02:18:50.722Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-19T02:18:50.722Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b25e996d11c8f0eede72a6f"
+  },
+  "nome": "Luva de Goleiro Nike",
+  "descricao": "Luva esportiva para goleiros",
+  "preco": 189.9,
+  "categoria": "ACESSÓRIOS",
+  "marca": "Nike",
+  "imagem": "https://exemplo.com/luva-nike.jpg",
+  "estoque": 8,
+  "ativo": true,
+  "createdAt": {
+    "$date": "2026-12-19T02:19:02.608Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-19T02:19:02.608Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b25e99ed11c8f0eede72a70"
+  },
+  "nome": "Bermuda Adidas Essentials",
+  "descricao": "Bermuda esportiva para treino",
+  "preco": 119.9,
+  "categoria": "VESTUÁRIO",
+  "marca": "Adidas",
+  "imagem": "https://exemplo.com/bermuda-adidas.jpg",
+  "estoque": 20,
+  "ativo": true,
+  "createdAt": {
+    "$date": "2026-12-19T02:19:10.742Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-19T02:19:10.742Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b25ea57d11c8f0eede72a72"
+  },
+  "nome": "Camisa Fluminense Oficial I 2026",
+  "descricao": "Melhor time do Rio",
+  "preco": 399.9,
+  "categoria": "VESTUÁRIO",
+  "marca": "Puma",
+  "imagem": "https://exemplo.com/camisa-fluminense-2026.jpg",
+  "estoque": 15,
+  "ativo": true,
+  "createdAt": {
+    "$date": "2026-12-19T02:22:15.892Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-19T02:22:15.892Z"
+  },
+  "__v": 0
+}]
