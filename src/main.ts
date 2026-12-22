@@ -1,4 +1,4 @@
-import { NestFactory } from '@nestjs/core';
+﻿import { NestFactory } from '@nestjs/core';
 import { ValidationPipe } from '@nestjs/common';
 import { SwaggerModule, DocumentBuilder } from '@nestjs/swagger';
 import { AppModule } from './app.module';
@@ -23,7 +23,7 @@ async function bootstrap() {
 
   const config = new DocumentBuilder()
     .setTitle('MegaSport API')
-    .setDescription('API para gerenciamento de produtos da MegaSport')
+    .setDescription('API para gerenciamento de produtos, usuários e pedidos da MegaSport')
     .setVersion('1.0')
     .build();
 
@@ -35,3 +35,4 @@ async function bootstrap() {
 }
 
 void bootstrap();
+
